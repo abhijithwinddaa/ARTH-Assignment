@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+.env
+.env.*
+!.env.example
+.venv
+venv/
+dist/
+build/
+.next/
+*.pyc
